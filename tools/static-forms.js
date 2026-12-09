@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var PHONE = (window.ccData && window.ccData.whatsapp) || '56952095222';
+  var PHONE = (window.ccData && window.ccData.whatsapp) || '56985201631';
 
   // Sin WordPress: cortar las llamadas que los plugins hacen a admin-ajax.php
   var isAjax = function (url) { return /admin-ajax\.php/.test(String(url)); };

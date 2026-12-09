@@ -11,7 +11,7 @@ Copia estática de https://cleans-chile-detailing-car-bccc60.flowcode-ai.cl/ (mo
 
 ## Qué se cambió respecto al original (WordPress)
 - **Links:** todos pasan a rutas relativas (funciona en local y en una subcarpeta de GitHub Pages). Se quitaron los `?ver=` de los archivos.
-- **Formularios:** los tres (cotización del tema, WPForms en /contacto y Forminator en /cotizar) ya no se envían a WordPress. Arman el mensaje y abren WhatsApp al +56 9 5209 5222. Las fotos adjuntas no se pueden mandar por link de WhatsApp: el mensaje le pide al cliente enviarlas por el chat.
+- **Formularios:** los tres (cotización del tema, WPForms en /contacto y Forminator en /cotizar) ya no se envían a WordPress. Arman el mensaje y abren WhatsApp al +56 9 8520 1631. Las fotos adjuntas no se pueden mandar por link de WhatsApp: el mensaje le pide al cliente enviarlas por el chat.
 - **Llamadas a WordPress:** se bloquean las que hacían los plugins a `admin-ajax.php`.
 - **Se quitaron:** los captchas, el decodificador de emails de Cloudflare (los emails quedaron escritos en el HTML), el cargador de emojis y los links a feeds, wp-json y xmlrpc.
 - **SEO:** todas las páginas llevan `noindex`, para que el mockup no compita en Google con el sitio principal.

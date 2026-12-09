@@ -370,3 +370,16 @@ ul { padding: 0; margin: 0; list-style: none; }
 	font-family: 'Oswald', sans-serif; text-transform: uppercase; color: var(--cc-text-muted);
 }
 .cc-tags-filter a.is-active, .cc-tags-filter a:hover { background: var(--cc-orange); border-color: var(--cc-orange); color: #fff; }
+
+/* ---------- Hero en teléfono: evitar que el texto se corte ---------- */
+@media (max-width: 640px) {
+	.cc-hero__content { width: 100%; max-width: 100%; box-sizing: border-box; padding: 56px 20px 40px; }
+	.cc-hero h1 { font-size: clamp(1.7rem, 7.4vw, 2.2rem); overflow-wrap: break-word; }
+	.cc-hero p.cc-hero__lead { font-size: 1.02rem; max-width: 100%; }
+	.cc-hero__ctas { gap: 10px; }
+	.cc-hero__ctas .cc-btn { flex: 1 1 auto; text-align: center; }
+	.cc-stats-bar { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 30px; }
+	.cc-stats-bar__item { padding-left: 10px; }
+	.cc-stats-bar__num { font-size: 1.25rem; }
+	.cc-stats-bar__label { font-size: .75rem; }
+}
