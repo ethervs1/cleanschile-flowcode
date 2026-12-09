@@ -80,7 +80,7 @@
       seen[key] = true;
       lines.push('• ' + (label && label !== value ? label + ': ' : '') + value);
     });
-    var text = '¡Hola Cleans Chile! Quiero cotizar:\n' + lines.join('\n');
+    var text = 'Hola, visité la web de Cleans Chile. Quiero cotizar:\n' + lines.join('\n');
     if (hasFile) text += '\n\nTe envío las fotos de mi auto por este chat.';
     return text;
   }
