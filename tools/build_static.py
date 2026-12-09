@@ -8,7 +8,7 @@ import shutil
 import sys
 import urllib.parse
 
-HOST = 'cleans-chile-detailing-car-bccc60.flowcode-ai.cl'
+HOST = 'cleans-chile-detailing-car-bccc60.flowcode-ai.cl'  # host de origen (WordPress)
 SRC, OUT = sys.argv[1], sys.argv[2]
 
 # 1) Copiar y renombrar archivos con query string (style.css?ver=1.css -> style.css)
