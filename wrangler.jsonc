@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cleanschile-flowcode",
+  "compatibility_date": "2026-12-07",
+  "observability": { "enabled": true },
+  "assets": { "directory": "." },
+  "routes": [
+    { "pattern": "cleanschile.cl", "custom_domain": true },
+    { "pattern": "www.cleanschile.cl", "custom_domain": true }
+  ]
+}
